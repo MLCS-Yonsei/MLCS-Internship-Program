@@ -13,11 +13,10 @@ Lab website: [MLCS][mlcs_link]
 
 ## Table of Contents
 
-1. Basic Python Programming
-2. Neural Networks
-3. Optimal Control
-4. Reinforcement Learning
-5. Mobile Robot
+1. Neural Networks
+2. Optimal Control
+3. Reinforcement Learning
+4. Robotics
 
 * * *
 
